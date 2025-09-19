@@ -1,0 +1,148 @@
+@import "../../css-config/mixins.scss";
+
+.main-header {
+    width: 100%;
+    padding: 0 40px;
+    color: white;
+    background-color: rgba(0,0,0,1);
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    z-index: 99;
+    opacity: 1;
+    margin-bottom: 0;
+    position: sticky;
+    @include md{
+        padding: 0 20px;
+    }
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 50px;
+        max-width: 1800px;
+        margin: 0 auto;
+        @include md {
+            height: 65px;
+        }
+        .left {
+            font-size: 22px;
+            font-weight: 700;
+            cursor: pointer;
+            @include md {
+                font-size: 34px;
+            }
+        }
+        .center {
+            list-style-type: none;
+            display: none;
+            @include md {
+                display: flex;
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            gap: 35px;
+            margin-right: 0;
+            padding-right: 0;
+            li{
+                font-size: 16px;
+                font-weight: 600px;
+                text-transform: uppercase;
+                cursor: pointer;
+                @include md {
+                    font-size: 20px
+                }
+            }
+        }
+        .right{
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            svg {
+                font-size: 20px;
+                cursor: pointer;
+                @include lg {
+                    font-size: 25px;
+                }
+            }
+            .bits-coin{
+                position: relative;
+                display: flex;
+                justify-content: center;
+                color: gold;
+                top: -5px;
+                display: none;
+                @include lg {
+                    position: relative;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    color: gold;
+                    align-items: center;
+                    top: 3px;
+                    gap: 8px;
+                    margin-right: 0;
+                }
+                span {
+                    min-width: 20px;
+                    text-align: center;
+                    position: absolute;
+                    top: 22px;   
+                    padding: 2.5px;
+                    font-size: 12px;
+                    line-height: 0.6;
+                    border-radius: 10px;
+                    color: gold;
+                    font-weight: 700;
+                    @include lg {
+                        top: 26px;
+                        position: relative;
+                        display: flex;
+                        justify-content: center;
+                        color: gold;
+                        top: -5px;
+                    }
+                }   
+            }
+            .search {
+                position: relative;
+                top: 3px;
+            }
+            .cart-icon {
+                position: relative;
+                top: 3px;
+                margin-right: 12px;
+                span {
+                    min-width: 20px;
+                    text-align: center;
+                    background-color: #F38723;
+                    position: absolute;
+                    padding: 2.5px;
+                    top: -5px;
+                    right: -12px;
+                    font-size: 12px;
+                    line-height: 1;
+                    border-radius: 10px;
+                    color: #212121;
+                }
+            }
+            .user-profile {
+                position: relative;
+                top: 3px;
+                color: goldenrod;
+            }
+        }
+    }
+
+    &.sticky-header {
+        background-color: rgba(0,0,0,1);
+        position: sticky;
+        top: 0;       
+        transform: translateY(-65px);
+        animation: stickyHeader 0.2s ease forwards;
+    }
+}
+
+@keyframes stickyHeader {
+    0% { transform: translateY(-65px);}
+    100% { transform: translateY(0);}
+}

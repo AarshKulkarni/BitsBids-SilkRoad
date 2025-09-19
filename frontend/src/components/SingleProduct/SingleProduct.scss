@@ -1,0 +1,160 @@
+@import "../../css-config/mixins.scss";
+
+.single-product-main-content {
+    margin: 20px 0;
+    @include md {
+        margin: 75px 0;
+    }
+    .layout {
+        max-width: calc(100% - 20px);
+        margin: 0 auto;
+        @include md {
+            max-width: 1200px;
+        }
+        .single-product-page {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            @include md {
+                flex-direction: row;
+            }
+            .left {
+                width: 100%;
+                background-color: rgba(0, 0, 0, 0.05);
+                flex-shrink: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                @include md {
+                    width: 400px;
+                    height: 400px;
+                }
+                img {
+                    max-width: 100%;
+                    max-height: 100%;
+                }
+            }
+            .right {
+                display: flex;
+                flex-direction: column;
+                padding-top: 20px;
+                @include md {
+                    padding: 0 35px;
+                }
+                .name {
+                    font-size: 20px;
+                    line-height: 28px;
+                    margin-bottom: 20px;
+                    @include md {
+                        font-size: 24px;
+                        line-height: 32px;
+                    }
+                }
+                .price {
+                    font-size: 24px;
+                    line-height: 32px;
+                    margin-bottom: 20px;
+                }
+                .desc {
+                    font-size: 14px;
+                    line-height: 20px;
+                    margin-bottom: 20px;
+                    color: #6b6b6b;
+                    @include md {
+                        font-size: 16px;
+                        line-height: 24px;
+                        margin-bottom: 20px;
+                    }
+                }
+
+                .bid-buttons {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    @include md {
+                        margin-top: 30px;
+                    }
+                    .rupee {
+                        margin-top: 4px;
+                        margin-right: 5px;
+                    }
+                    .bid-amount{
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .bid-amount form {
+                        display: inline-flex;
+                        justify-content: space-evenly;
+                    }
+                    .bid-amount label {
+                        width: 100%;
+                        height: 100%;
+                        margin-top: 4px;
+                        font-size: large;
+                        display: inline-block;
+                    }
+                    .bid-amount input {
+                        width: 100%;
+                        margin-left: 0;
+                        padding: 6px 10px;
+                        border: 1px solid #ccc;
+                        box-sizing: border-box;
+                        display: block;
+                    }
+                    .bid-now-button {
+                        margin-top: 30px;
+                        margin-bottom: 30px;
+                        margin-left: 50px;
+                        outline: 0;
+                        border: 0;
+                        height: 50px;
+                        width: 180px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        cursor: pointer;
+                        font-size: 16px;
+                        color: white;
+                        background: #F38723;
+                        border-bottom: 3px solid #8d5118;
+                        flex-grow: 1;
+                        @include md {
+                            flex-grow: unset;
+                        }
+                        svg {
+                            margin-right: 10px;
+                        }
+                    }
+                }
+
+                .divider {
+                    margin: 20px 0;
+                    height: 1px;
+                    width: 100%;
+                    background-color: rgba(0, 0, 0, 0.1);
+                }
+
+                .info-item {
+                    .text-bold {
+                        font-size: 18px;
+                        font-weight: 500;
+                        display: block;
+                        &:nth-child(1) {
+                            margin-bottom: 20px;
+                        }
+                        span {
+                            font-size: 16px;
+                            font-weight: 400;
+                            cursor: pointer;
+                            color: #6b6b6b;
+                        }
+                        svg {
+                            margin: 0 5px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

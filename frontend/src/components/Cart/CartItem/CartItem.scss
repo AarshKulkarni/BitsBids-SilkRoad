@@ -1,0 +1,75 @@
+.cart-products-3 {
+    display: flex;
+    flex-direction: column;
+    .cart-product-3 {
+        padding: 25px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+
+            .img-container-3 {    
+                background-color: rgba(0,0,0,0.05);
+                width: 60px;
+                height: 60px;
+                right: 30px;
+                img {
+                    position: relative;
+                    width: 80px;
+                    height: 80px;
+                    left: 30px;
+                    top: -10px;
+                }
+            }
+            .prod-details-3 {
+                position: relative;
+                display: flex;
+                right: -140px;
+                top: -80px;
+                flex-direction: column;
+                .name-3 {
+                    text-overflow: ellipsis;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    font-size: 22px;
+                    line-height: 1;
+                    font-weight: 600;
+                    display: block;
+                    padding-right: 25px;
+                }
+                .text-3 {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                    font-size: 16px;
+                    font-weight: 600;
+                    .highlight {
+                        color: gold;
+                    }
+                }
+                button {
+                    position: relative;
+                    background-color: red;
+                    padding: 0;
+                    width: 50px;
+                    height: 20px;
+                    left: 30px;
+                    margin-top: 5px;
+                    outline: 0;
+                    border: 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    cursor: pointer;
+                    font-size: 16px;
+                    color: white;
+                    background: #F38723;
+                    border-bottom: 3px solid #8d5118;
+                    flex-grow: 1;
+                    svg {
+                        margin-right: 10px;
+                    }
+                }
+            }
+        
+    }
+}

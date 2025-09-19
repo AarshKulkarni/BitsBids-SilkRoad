@@ -1,0 +1,101 @@
+@import "../../css-config/mixins.scss";
+
+.profile-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 52%;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 99;
+    @include md {
+        height: 52%;
+    }
+    @include xxl {
+        height: calc(100vh - 60%);
+    }
+    .profile-content {
+        width: 100%;
+        height: 100%;
+        background: white;
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        transform: translateX(100%);
+        animation: slideProfileWindow 0.005s ease forwards;
+        border-radius: 30px;
+        @include md {
+            width: 280px;
+        }
+        .profile-header {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 20px 10px 15px;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            .close-btn {
+                margin-right: 15px;
+            }
+            .heading {
+                display: flex;
+                flex-grow: 1;
+                margin-bottom: 0;
+                font-size: 20px;
+                font-weight: 700;
+                text-transform: uppercase;
+                justify-content: center;
+            }
+        }
+        .empty-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-top: 40px;
+            margin: 0;
+            .buttons {
+                display: flex;
+                flex-direction: row;
+            }
+            img {
+                height: 120px;
+                width: 120px;
+                margin-top: 10px;
+                border-radius: 50px;
+            }
+            svg {
+                font-size: 120px;
+                opacity: 0.1;
+            }
+            .return-cta {
+                outline: 0;
+                border: 0;
+                height: 40px;
+                width: 100px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 10px;
+                cursor: pointer;
+                font-size: 13px;
+                font-weight: 400;
+                color: black;
+                background: white;
+                border-radius: 40px;
+                border: 2px solid rgba(0,0,0,0.8);
+                &:hover {
+                    opacity: 0.82;
+                }
+            }
+        }
+    }
+}
+
+@keyframes slideProfileWindow {
+    //0% { opacity: 0; transform: scale(0.1); }
+    //100% { opacity: 1; transform: scale(1); }
+    100%{ transform: translateY(0);}
+    0%{ transform: translateY(-100%);}
+}
